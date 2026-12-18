@@ -10,6 +10,12 @@
 
     <p>Lorem ipsum, dolor sit amet consectetur adipisicing elit. Nam saepe maiores ratione
          quae quo similique atque explicabo,
-         voluptatum magni odio, accusantium nemo nisi, deleniti cupiditate natus rem libero ex optio!</p>
+         voluptatum magni odio, accusantium nemo nisi, deleniti cupiditate
+          natus rem libero ex optio!</p>
+
+     <ul>
+        <li>satu</li>
+        <li>dua</li>
+     </ul>     
 </body>
 </html>
